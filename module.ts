@@ -1,1 +1,1 @@
-export type * as waiting_ from "./index.ts";
+export * as waiting_ from "./index.ts";
